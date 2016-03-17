@@ -10,5 +10,5 @@ Aca va la descripción del proyecto,  miembros (nombres y roles) y cualquier otr
 
 ### Roles
 * Elizabeth Minchaca : 
-* Sebastián Nunez : 
 * Ezequiel Enriquez : 
+* Sebastián Nunez : 
