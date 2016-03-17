@@ -1,4 +1,4 @@
-# Anotaciones sobre las entrevistas con el cliente
+# Anotaciones de las entrevistas
 
 Nota: Aca va todas aquellas anotaciones que vayamos recogiendo de las entreviatas con el cliente ya sean presenciales o virtuales.
 
