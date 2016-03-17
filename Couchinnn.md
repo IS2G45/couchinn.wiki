@@ -4,6 +4,6 @@
 Aca va la descripción del proyecto,  miembros (nombres y roles) y cualquier otra información relevante. Es importante que en todo momento aparezca claramente el rol de cada miembro, debiéndose actualizar el rol de scrum master en la página cada vez que cambie.
 
 ### Miembros del grupo
-Elizabeth Minchaca - Nro Alumno 0000/0 - Email: elizabeth.minchaca@gmail.com
-Sebastián Nunez - Nro Alumno 0000/0 - sebnunez1@gmail.com
-Ezequiel Enriquez - Nro Alumno 5962/0 - jee1983@gmail.com
+* Elizabeth Minchaca - Nro Alumno 0000/0 - Email: elizabeth.minchaca@gmail.com
+* Sebastián Nunez - Nro Alumno 0000/0 - Email: sebnunez1@gmail.com
+* Ezequiel Enriquez - Nro Alumno 5962/0 - Email: jee1983@gmail.com
