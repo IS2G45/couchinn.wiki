@@ -6,7 +6,7 @@ Aca va la descripción del proyecto,  miembros (nombres y roles) y cualquier otr
 ### WebSite
 
 * Actual: [http://couchinn.tumblr.com/](http://couchinn.tumblr.com/)
-* En Desarrollo: [http://is2g45.github.io/couchinn/](http://is2g45.github.io/couchinn/)
+* Nuevo (en desarrollo): [http://is2g45.github.io/couchinn/](http://is2g45.github.io/couchinn/)
 
 ### Miembros del Equipo
 * Elizabeth Minchaca - Nro Alumno 0000/0 - Email: elizabeth.minchaca@gmail.com
