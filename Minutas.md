@@ -12,4 +12,4 @@ Un Ejemplo podria ser:
 * Se clasificará los tipos de hospedajes (casa, choza, etc) y tipos de usuario (común y premium).
 * Se cobrará a usuarios premium en un sólo pago y con tarjeta  de crédito .
 * Se permitirá mostrar fotos del lugar de hospedaje, si es usuario premium.
-* La información de hospedaje consistirá de una foto si es usuario premium, descripción del lugar, capacidad de personas, contacto (sólo pa los administradores).
+* La información de hospedaje consistirá de una foto si es usuario premium, descripción del lugar, capacidad de personas, contacto (sólo pa los administradores). --_**Elizabeth**_
