@@ -9,7 +9,7 @@ Aca va la descripción del proyecto,  miembros (nombres y roles) y cualquier otr
 * Nuevo (en desarrollo): [http://is2g45.github.io/couchinn/](http://is2g45.github.io/couchinn/)
 
 ### Miembros del Equipo
-* Elizabeth Minchaca - Nro Alumno 0000/0 - Email: elizabeth.minchaca@gmail.com
+* Elizabeth Minchaca - Nro Alumno 10137/5 - Email: elizabeth.minchaca@gmail.com
 * Ezequiel Enriquez - Nro Alumno 5962/0 - Email: jee1983@gmail.com
 * Sebastián Nunez - Nro Alumno 0000/0 - Email: sebnunez1@gmail.com
 
