@@ -3,7 +3,8 @@
 Descripción: Aca va todas aquellas anotaciones que vayamos recogiendo de las entreviatas con el cliente ya sean presenciales o virtuales.
 
 ### 15/03/2016: 18:30hs - Reunión personal con el cliente
-* El usuario no pretende que su sistema se use mas allá del ámbito nacional. Se podría proponer en el Documento de Especificación de Requerimientos de Software (SRS) como futura expansión. -- _**Ezequiel**_
+* El cliente quiere usar el término **Couch** para referirse a los Hospedajes en el Sistema.
+* El Cliente no pretende que su sistema se use mas allá del ámbito nacional. Se podría proponer en el Documento de Especificación de Requerimientos de Software (SRS) como futura expansión. -- _**Ezequiel**_
 * Se calificará con puntuación a un hospedaje por quienes fueron hospedados.
 * Se calificará con puntuación a un hospedado por parte del dueño del hospedaje.
 * No es un intercambio de hospedaje.
