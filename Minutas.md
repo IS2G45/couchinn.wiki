@@ -4,7 +4,7 @@ Descripción: Aca va todas aquellas anotaciones que vayamos recogiendo de las en
 
 ### 15/03/2016: 18:30hs - Reunión personal con el cliente
 * El cliente quiere usar el término **Couch** para referirse a los Hospedajes en el Sistema.
-* El Cliente no pretende que su sistema se use mas allá del ámbito nacional. Se podría proponer en el Documento de Especificación de Requerimientos de Software (SRS) como futura expansión. -- _**Ezequiel**_
+* El Cliente no pretende que su sistema se use mas allá del ámbito nacional. Se podría proponer en el Documento de Especificación de Requerimientos de Software (SRS) como futura expansión.
 * Se calificará con puntuación a un **Couch** por quienes fueron hospedados.
 * Se calificará con puntuación a un ucuario hospedado por parte del dueño del **Couch**.
 * No es un intercambio de hospedaje.
@@ -15,5 +15,5 @@ Descripción: Aca va todas aquellas anotaciones que vayamos recogiendo de las en
 * Se cobrará a usuarios premium en un sólo pago y con tarjeta  de crédito.
 * Se permitirá mostrar fotos del lugar del **Couch**, **sólo** si es usuario premium.
 * El Cliente no sabe aún si quiere que los **Couch** usen Goereferenciación para una ubicación más eficiente en la publicación. Se podría proponer en el Documento de Especificación de Requerimientos de Software (SRS) como futura expansión
-* La información de hospedaje consistirá de una foto si es usuario premium, descripción del lugar, capacidad de personas, contacto (sólo pa los administradores). --_**Elizabeth**_
+* La información de hospedaje consistirá de una foto si es usuario premium, descripción del lugar, capacidad de personas, contacto (sólo pa los administradores).
 * Hoy en día todas las solicitudes y reservas de **Couch** pasan a traves del administrador del Sistema. Este es un punto escencial que quieren automatizar pero sin perder el control del proceso. El cliente no esta dispuesto a permitir que la comunicación sea directamente entre el dueño del hospedaje y los interesados en hospedarse.
