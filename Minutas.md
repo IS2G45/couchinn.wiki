@@ -10,7 +10,7 @@ Descripción: Aca va todas aquellas anotaciones que vayamos recogiendo de las en
 * No es un intercambio de hospedaje.
 * El cliente cuenta con un Logo y un nombre que pretenden usar para identificar el Sistema. 
 * El cliente no posee un dominio web registrado con el nombre del Sistema.
-* Se clasificará los tipos de **Couch**(casa, choza, etc).
+* Se clasificará los tipos de **Couch** (casa, choza, etc).
 * Se clasificará los tipos de usuario (común y premium).
 * Se cobrará a usuarios premium en un sólo pago y con tarjeta  de crédito.
 * Se permitirá mostrar fotos del lugar del **Couch**, **sólo** si es usuario premium.
