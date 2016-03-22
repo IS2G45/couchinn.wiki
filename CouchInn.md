@@ -1,9 +1,10 @@
 ![Couchinn](http://static.tumblr.com/5473d74e35693e4a261933b04b13080e/vhrhomj/eAknuqhz5/tumblr_static_7fu7jer965gk4w4cok4ooo4cw_2048_v2.png)
 ### Descripción del Proyecto
 
-Aca va la descripción del proyecto,  miembros (nombres y roles) y cualquier otra información relevante. Es importante que en todo momento aparezca claramente el rol de cada miembro, debiéndose actualizar el rol de scrum master en la página cada vez que cambie.
+CouchInn es un Sistema que administra las publicaciones de hospedajes y las reservas de las mismas. Los hospedajes son del tipo familiar
 
 
+Descripción: Aca va la descripción del proyecto,  miembros (nombres y roles) y cualquier otra información relevante. Es importante que en todo momento aparezca claramente el rol de cada miembro, debiéndose actualizar el rol de scrum master en la página cada vez que cambie.
 
 ### WebSite
 
