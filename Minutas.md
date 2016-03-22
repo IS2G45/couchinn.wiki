@@ -6,7 +6,7 @@ Descripción: Aca va todas aquellas anotaciones que vayamos recogiendo de las en
 * El cliente quiere usar el término **Couch** para referirse a los Hospedajes en el Sistema.
 * El Cliente no pretende que su sistema se use mas allá del ámbito nacional. Se podría proponer en el Documento de Especificación de Requerimientos de Software (SRS) como futura expansión.
 * Se calificará con puntuación a un **Couch** por quienes fueron hospedados.
-* Se calificará con puntuación a un ucuario hospedado por parte del dueño del **Couch**.
+* Se calificará con puntuación a un usuario hospedado por parte del dueño del **Couch**.
 * No es un intercambio de hospedaje.
 * El cliente cuenta con un Logo y un nombre que pretenden usar para identificar el Sistema. 
 * El cliente no posee un dominio web registrado con el nombre del Sistema.
