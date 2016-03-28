@@ -18,3 +18,6 @@ Descripción: Aca va todas aquellas anotaciones que vayamos recogiendo de las en
 * La información de hospedaje consistirá de una foto si es usuario premium, descripción del lugar, capacidad de personas, contacto (sólo para los administradores).
 * Hoy en día todas las solicitudes y reservas de **Couch** pasan a traves del administrador del Sistema. Este es un punto escencial que quieren automatizar pero sin perder el control del proceso. El cliente no esta dispuesto a permitir que la comunicación sea directamente entre el dueño del hospedaje y los interesados en hospedarse.
 * El Cliente no sabe aún si quiere visualizar el Sistema en Dispositivos Móbiles. Deberiamos analizarlo e incluirlo como opción en el Documento de Especificación de Requerimientos de Software (SRS).
+
+### 22/03/2016: 18:30hs - Reunión personal con el cliente
+* La información de hospedaje consistirá de una foto si es usuario premium, descripción del lugar, capacidad de personas, contacto (sólo para los administradores).
