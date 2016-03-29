@@ -24,7 +24,7 @@ Descripción: Aca va todas aquellas anotaciones que vayamos recogiendo de las en
 * El sistema va a contemplar el Alta, Baja y Modificación de cada Couch.
 * Por el momento no creen necesitar un tipo de usuario nuevo interactuando en el Sistema pero estan dispuestos a escuchar una propuesta concreta sobre un usuario Moderador intirviniendo y tomando deciciones en los comnetarios de los Couch.
 * Las calificaciones son puntuaciones de 1 a 5 mas un comentario relacionado. Las calificaciones tando del Couch como del visitante son obligatorias.
-* Por el momento no tienen pensado implementar un mecanismo de tiempo máximo para calificar pero estan dispuestos a analizar propuestas al respecto.
+* Por el momento no tienen pensado implementar un mecanismo de tiempo límite para calificar pero estan dispuestos a analizar propuestas al respecto.
 * En los listados, los criterios de ordenación tienen que ser dinámicos y se aplican a los campos: lugar, capacidad, tipo de hospedaje, fecha de disponiblidad y calificación.
 * Tenemos que proponer la implementación de la Accesibilidad Web en el nuevo Sistema.
 
