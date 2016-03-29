@@ -20,4 +20,10 @@ Descripción: Aca va todas aquellas anotaciones que vayamos recogiendo de las en
 * El Cliente no sabe aún si quiere visualizar el Sistema en Dispositivos Móbiles. Deberiamos analizarlo e incluirlo como opción en el Documento de Especificación de Requerimientos de Software (SRS).
 
 ### 22/03/2016: 18:30hs - Reunión personal con el cliente
-* La información de hospedaje consistirá de una foto si es usuario premium, descripción del lugar, capacidad de personas, contacto (sólo para los administradores).
+* Habria que proponer una forma de administrar un estado para cada Couch.
+* Por el momento no creen necesitar un tipo de usuario nuevo interactuando en el Sistema pero estan dispuestos a escuchar una propuesta concreta sobre un usuario Moderador intirviniendo y tomando deciciones en los Couch.
+* Las calificaciones son puntuaciones de 1 a 5 mas un comentario relacionado. Las calificaciones tando del Couch como del visitante son obligatorias.
+* Por el momento no tienen pensado implementar un mecanismo de tiempo máximo para calificar pero estan dispuestos a analizar propuestas al respecto.
+* En los listados, los criterios de ordenación tienen que ser dinámicos y se aplican a los campos: lugar, capacidad, tipo de hospedaje, fecha de disponiblidad y calificación.
+
+ 
