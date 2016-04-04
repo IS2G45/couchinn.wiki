@@ -13,10 +13,13 @@ CouchInn es un Sistema que conecta a los viajeros con personas de distintos luga
 * Ezequiel Enriquez - Nro Alumno 5962/0 - Email: jee1983@gmail.com
 * Sebastián Nunez - Nro Alumno 0000/0 - Email: sebnunez1@gmail.com
 
-### Roles
-## Dueño del producto: Luciana Portaceluti y Marcela.
-## Scrum Master:
-## Equipo:
+## Roles
+### Product Owner: 
+* Luciana Portaceluti y Marcela.
+
+### ScrumMaster:
+*
+### Equipo de desarrollo:
 * Elizabeth Minchaca
 * Ezequiel Enriquez 
 * Sebastián Nunez 
