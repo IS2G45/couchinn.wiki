@@ -15,9 +15,11 @@ CouchInn es un Sistema que conecta a los viajeros con personas de distintos luga
 
 ## Roles
 ### Product Owner:
-* Luciana Portaceluti y Marcela.
+* Luciana Portaceluti y Marcela
+
 ### ScrumMaster:
-* Ana Laura Vicenzi.
+* Ana Laura Vicenzi
+
 ### Equipo de desarrollo:
 * Elizabeth Minchaca
 * Ezequiel Enriquez 
