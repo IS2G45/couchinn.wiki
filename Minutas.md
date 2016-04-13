@@ -25,6 +25,8 @@ Descripción: Aca va todas aquellas anotaciones que vayamos recogiendo de las en
 * Por el momento no creen necesitar un tipo de usuario nuevo interactuando en el Sistema pero estan dispuestos a escuchar una propuesta concreta sobre un usuario Moderador intirviniendo y tomando deciciones en los comnetarios de los Couch.
 * Las calificaciones son puntuaciones de 1 a 5 mas un comentario relacionado. Las calificaciones tando del Couch como del visitante son obligatorias.
 * Por el momento no tienen pensado implementar un mecanismo de tiempo límite para calificar pero estan dispuestos a analizar propuestas al respecto.
+* Necesitan un reporte que muestre las ganancias (membresias premium) entre dos fechas determinadas.
+* Necesitan un reporte que muestre las solicitudes aceptadas entre dos fechas determinadas.
 * En los listados, los criterios de ordenación tienen que ser dinámicos y se aplican a los campos: lugar, capacidad, tipo de hospedaje, fecha de disponiblidad y calificación.
 * Tenemos que proponer la implementación de la Accesibilidad Web en el nuevo Sistema.
 
