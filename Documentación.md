@@ -7,5 +7,5 @@ Descripción: Aca va la recolección de toda la documentación que se vaya gener
 * Std(830)-SRS: [Especificación de Requerimientos] (https://docs.google.com/document/d/17hjA__tw6nM5SUuxkjT4iw1ToXPHU4J9FbQP0RW_p2w/edit?usp=sharing)
 * Diseño de datos: [DER] (https://docs.google.com/document/d/1h00z46GDeeKemoR_JH2SMcg3VNVuoV2n6V_hZE-fylw/edit?usp=sharing)
 * PGP: [Plan de Gestión de Proyecto] (https://docs.google.com/document/d/1vRqJJNbQi-PIS01hQ3W16FI0LoALUXyuKUIsi7tz7m0/edit?usp=sharing)
-* Documento de Diseño: [Documento de Diseño de Interfaz] (https://docs.google.com/document/d/174x8rIlqp6CixolprRwu79knsvR1Djt_Cg1qHEYKXnc/edit?usp=sharing)
+* Documento de Diseño: [Diseño de Interfaz] (https://docs.google.com/document/d/174x8rIlqp6CixolprRwu79knsvR1Djt_Cg1qHEYKXnc/edit?usp=sharing)
 * PGP: [Riesgos] (https://docs.google.com/document/d/1KZx9QsynpMuqz36VpEQbANHZ48EmiIRN9CTb8MRPzHE/edit?usp=sharing)
