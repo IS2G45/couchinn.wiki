@@ -11,7 +11,7 @@ CouchInn es un Sistema que conecta a los viajeros con personas de distintos luga
 ### Miembros del Equipo
 * Elizabeth Minchaca - Nro Alumno 10137/5 - Email: elizabeth.minchaca@gmail.com
 * Ezequiel Enriquez - Nro Alumno 5962/0 - Email: jee1983@gmail.com
-* Sebastián Nunez - Nro Alumno 0000/0 - Email: sebnunez1@gmail.com
+* Sebastián Nunez - Nro Alumno 7828/3 - Email: sebnunez1@gmail.com
 
 ## Roles
 ### Product Owner:
